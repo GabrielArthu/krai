@@ -1,0 +1,386 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #0b0d26;
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+.hero {
+    height: 80vh;
+    background: url("./MainBack.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding-top: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: serif;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.menu a:hover {
+    opacity: 1;
+}
+
+.btn-login {
+    border: 1px solid white;
+    padding: 8px 20px;
+    border-radius: 4px;
+}
+
+.hero-content {
+    margin-top: 15vh;
+    width: 60%;
+}
+
+.hero-content h1 {
+    font-size: 120px;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: white;
+    font-size: 40px;
+}
+
+.btn-white {
+    display: inline-block;
+    background: white;
+    color: #0b0d26;
+    padding: 15px 30px;
+    text-decoration: none;
+    margin-top: 30px;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.adventure {
+    padding: 80px 0;
+    background-color: #1a1a40;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 20px;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    font-family: serif;
+}
+
+.section-number {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.red-text,
+.card-num {
+    color: #e74c3c;
+}
+
+.cards-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #2a2a55;
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+    padding-bottom: 30px;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-image-wrapper {
+    height: 180px;
+    background-color: #463db2;
+    position: relative;
+    margin-bottom: 60px;
+}
+
+.card-id {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.circle-illustration {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid #2a2a55;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+#img-placeholder-2 {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-image: url('./fire.png');
+    background-size: cover;
+    background-position: center;
+}
+
+#img-placeholder-1 {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-image: url('./mochila.png');
+    background-size: cover;
+    background-position: center;
+}
+
+#img-placeholder-3 {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-image: url('./montanha.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-content {
+    padding: 0 30px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-family: serif;
+}
+
+.card p {
+    font-size: 13px;
+    color: #b0b0d0;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.card button {
+    background: #ff6600;
+    border: none;
+    color: white;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-weight: bold;
+    align-self: center;
+    border-radius: 2px;
+}
+
+.gallery {
+    padding: 80px 0;
+    background-color: #0b0d26;
+}
+
+.gallery-content {
+    display: flex;
+    background-color: #2a2a55;
+    min-height: 400px;
+}
+
+.gallery-img {
+    flex: 6;
+    background-image: url('./canva.png');
+    background-color: #463db2;
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+}
+
+.gallery-text {
+    flex: 4;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.gallery-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.gallery-text h3 {
+    font-size: 32px;
+    font-family: serif;
+    line-height: 1.2;
+}
+
+.year {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.details p {
+    font-size: 13px;
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.orange-text {
+    color: #ff6600;
+}
+
+.btn-orange {
+    background-color: #d35400;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+/* ----------------Medias--------------------*/
+@media (max-width: 1024px) {
+
+    .hero-content h1 {
+        font-size: 80px;
+    }
+
+    .gallery-content {
+        flex-direction: column;
+    }
+
+    .gallery-img {
+        min-height: 400px;
+        flex: none;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 50px;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    .hero-content h1 {
+        font-size: 60px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+
+    .card {
+        min-width: 100%;
+    }
+
+    .circle-illustration {
+
+        width: 100px;
+        height: 100px;
+        bottom: -50px;
+    }
+
+    .card-image-wrapper {
+        margin-bottom: 50px;
+    }
+
+    .gallery-text {
+        padding: 30px 20px;
+    }
+
+    .gallery-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
